@@ -21,7 +21,7 @@
       shell = emulator:
         let home = "${sdk emulator}/libexec/android-sdk";
         in pkgs.mkShell {
-          packages = [ jdk (sdk emulator) pkgs.android-tools ];
+          packages = [ jdk (sdk emulator) pkgs.android-tools pkgs.just ];
           JAVA_HOME = jdk.home;
           ANDROID_HOME = home;
           ANDROID_SDK_ROOT = home;
