@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:paddingHorizontal="8dp">
+    <TextView android:id="@+id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" android:textSize="12sp" android:alpha="0.85" android:text="17:00" android:fontFamily="cursive" />
+    <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" android:textSize="15sp" android:textStyle="bold" android:text="Next up" android:fontFamily="cursive" />
+</LinearLayout>

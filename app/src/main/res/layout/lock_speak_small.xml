@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:paddingHorizontal="8dp">
+    <ImageView android:layout_width="52dp" android:layout_height="52dp" android:src="@drawable/face_white" android:contentDescription="@string/tile_speak" />
+    <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFFFF" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" android:layout_marginStart="8dp" android:textSize="15sp" android:textStyle="bold" android:text="Tell kismet" android:fontFamily="cursive" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<samsung-appwidget-info xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:targetHost="6"
+    app:widgetSize="3"
+    app:initialLayoutTiny="@layout/lock_speak_tiny"
+    app:previewLayoutTiny="@layout/lock_speak_tiny"
+    app:initialLayoutSmall="@layout/lock_speak_small"
+    app:previewLayoutSmall="@layout/lock_speak_small" />

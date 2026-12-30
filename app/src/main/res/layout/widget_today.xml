@@ -1,0 +1,15 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/paper" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/paper_sheet" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingVertical="6dp">
+        <FrameLayout android:id="@+id/head" android:layout_width="match_parent" android:layout_height="56dp">
+            <ImageView android:id="@+id/head_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitStart" />
+            <TextView android:id="@+id/mic" android:layout_width="44dp" android:layout_height="match_parent" android:layout_gravity="end" android:layout_marginEnd="52dp" android:contentDescription="@string/tile_speak" />
+            <TextView android:id="@+id/add" android:layout_width="52dp" android:layout_height="match_parent" android:layout_gravity="end" android:contentDescription="@string/add_to_kismet" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="86dp">
+            <ImageView android:id="@+id/focus_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitStart" />
+            <TextView android:id="@+id/focus_check" android:layout_width="68dp" android:layout_height="match_parent" android:layout_gravity="end" />
+        </FrameLayout>
+        <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="2dp" />
+    </LinearLayout>
+</FrameLayout>

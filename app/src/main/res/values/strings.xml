@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">kismet</string>
+    <string name="add_to_kismet">Add to kismet</string>
+    <string name="tile_speak">Speak to kismet</string>
+    <string name="tile_add">Add to kismet</string>
+    <string name="widget_today">Today</string>
+    <string name="widget_today_about">Your agenda from now on. Check things off without opening the app.</string>
+    <string name="widget_next">Next up</string>
+    <string name="widget_next_about">The one thing that comes next.</string>
+    <string name="widget_month">Week</string>
+    <string name="widget_month_about">The next seven days, a line each.</string>
+    <string name="widget_capture">Quick add</string>
+    <string name="widget_capture_about">Type or say a task from the home screen.</string>
+    <string name="lock_next">Next up (lock screen)</string>
+    <string name="lock_next_about">What comes next, below the clock.</string>
+    <string name="lock_left">Left today (lock screen)</string>
+    <string name="lock_left_about">How many tasks are left today.</string>
+    <string name="lock_speak">Speak (lock screen)</string>
+    <string name="lock_speak_about">Tap to tell kismet something.</string>
+</resources>

@@ -1,0 +1,7 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@android:id/background" android:layout_width="wrap_content" android:layout_height="64dp" android:layout_gravity="center">
+        <ImageView android:id="@+id/paper" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/paper_pill" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/pic" android:layout_width="wrap_content" android:layout_height="64dp" android:adjustViewBounds="true" android:scaleType="fitCenter" />
+        <TextView android:id="@+id/mic" android:layout_width="68dp" android:layout_height="match_parent" android:layout_gravity="end" android:contentDescription="@string/tile_speak" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Attributes One UI reads (by name) to offer a widget in the row under the lock screen clock. Samsung
+  has not documented them; the names and values follow community projects that copied them from One UI
+  system apps. Sizes: 1 tiny (1x1), 2 small (2x1), 3 both. Style: 1 colorful, 2 monotone.
+-->
+<resources>
+    <attr name="targetHost" format="integer" />
+    <attr name="widgetStyle" format="integer" />
+    <attr name="widgetSize" format="integer" />
+    <attr name="previewSize" format="integer" />
+    <attr name="lockWidgetSize" format="integer" />
+    <attr name="monotoneWidgetSize" format="integer" />
+    <attr name="initialLayoutTiny" format="reference" />
+    <attr name="previewLayoutTiny" format="reference" />
+    <attr name="initialLayoutSmall" format="reference" />
+    <attr name="previewLayoutSmall" format="reference" />
+    <attr name="monotoneInitialLayoutTiny" format="reference" />
+    <attr name="monotonePreviewLayoutTiny" format="reference" />
+    <attr name="monotoneInitialLayoutSmall" format="reference" />
+    <attr name="monotonePreviewLayoutSmall" format="reference" />
+</resources>
